@@ -1,5 +1,2 @@
-streamlit
-pandas
-plotly
-textblob
-openai
+Flask
+gunicorn
